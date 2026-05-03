@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hemanth Dhamodharan | Data & Systems Developer</title>
+    <style>
+        
+        :root {
+            --primary: #2A9D8F; 
+            --bg: #121212; 
+            --card-bg: #1E1E1E; 
+            --text: #F5F5F5; 
+            --text-muted: #A0A0A0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        header {
+            padding: 100px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+            border-bottom: 3px solid var(--primary);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3.5rem;
+            letter-spacing: 2px;
+        }
+        header p {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-top: 10px;
+            font-weight: 600;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--primary);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+        .about-text {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+        }
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .skill-tag {
+            background-color: var(--card-bg);
+            padding: 10px 20px;
+            border-radius: 5px;
+            border-left: 3px solid var(--primary);
+            font-weight: bold;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .project-card {
+            background-color: var(--card-bg);
+            padding: 25px;
+            border-radius: 8px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(42, 157, 143, 0.2);
+        }
+        .project-card h3 {
+            margin-top: 0;
+            color: var(--primary);
+        }
+        .project-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #0a0a0a;
+            margin-top: 40px;
+            color: var(--text-muted);
+        }
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 30px;
+            background-color: var(--primary);
+            color: #fff;
+            border-radius: 5px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #21867a;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Hemanth Dhamodharan</h1>
+    <p>Data Analytics | Software Development | Business Information Systems</p>
+    <a href="#contact" class="btn">Let's Work Together</a>
+</header>
+
+<div class="container">
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <p class="about-text">
+            I am a Business Computer Information Systems senior at the University of North Texas, specializing in building automated systems, designing efficient databases, and uncovering actionable business insights through data visualization. I help businesses solve complex problems by developing custom dashboards and writing scalable code. When I am not building software or diving into data structures, you can usually find me at the gym lifting weights or reading a good book.
+        </p>
+    </section>
+
+    <section id="skills" style="margin-top: 50px;">
+        <h2 class="section-title">Technical Expertise</h2>
+        <div class="skills-grid">
+            <div class="skill-tag">Python & Automation</div>
+            <div class="skill-tag">SQL & IBM Db2</div>
+            <div class="skill-tag">Tableau & Power BI</div>
+            <div class="skill-tag">Core Java</div>
+            <div class="skill-tag">C & C++</div>
+            <div class="skill-tag">Web Dev (HTML/CSS/JS)</div>
+            <div class="skill-tag">Mainframe & COBOL</div>
+            <div class="skill-tag">Excel Modeling</div>
+        </div>
+    </section>
+
+    <section id="projects" style="margin-top: 50px;">
+        <h2 class="section-title">Featured Work</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Campground Reservation Database</h3>
+                <p><strong>Tech Stack:</strong> SQL, IBM Db2</p>
+                <p>Designed a comprehensive multi-table database schema with distinct keys and indexes to maintain strict data integrity. Developed complex SQL queries utilizing multi-table joins and aggregations to analyze occupancy trends and campsite amenity usage patterns for business intelligence.</p>
+            </div>
+            <div class="project-card">
+                <h3>Product Profitability Dashboard</h3>
+                <p><strong>Tech Stack:</strong> Tableau, Data Analytics</p>
+                <p>Created a highly interactive dashboard visualizing massive datasets of sales and profit metrics across various product subcategories. Built in region specific filters and color-coded profit indicators to reveal performance variances and guide strategic resource reallocation.</p>
+            </div>
+            <div class="project-card">
+                <h3>Library Management System</h3>
+                <p><strong>Tech Stack:</strong> Python, JSON, OOP</p>
+                <p>Constructed a complete catalog management system utilizing fundamental object oriented programming concepts like inheritance and polymorphism. Implemented automated loan status tracking, overdue fine calculations, and secure CRUD operations for inventory management.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" style="margin-top: 50px;">
+        <h2 class="section-title">Contact</h2>
+        <p class="about-text">Looking for custom dashboards, robust database setup, or efficient automation scripts? Let's discuss how my technical solutions can improve your business operations.</p>
+        <p style="font-size: 1.1rem;">
+            <strong>Email:</strong> <a href="mailto:hemanthdhamodharan675@gmail.com">hemanthdhamodharan675@gmail.com</a><br>
+            <strong>LinkedIn:</strong> <a href="www.linkedin.com/in/hemanth-dhamodharan" target="_blank">View My Profile</a><br>
+        </p>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2026 Hemanth Dhamodharan. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
